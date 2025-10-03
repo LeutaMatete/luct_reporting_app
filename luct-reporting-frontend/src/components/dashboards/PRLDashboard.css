@@ -1,0 +1,142 @@
+/* src/components/dashboards/PRLDashboard.css */
+
+.prl-dashboard {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.dashboard-title {
+    color: #0d3b66;
+    font-weight: 700;
+    margin-bottom: 1.8rem;
+    font-size: 1.9rem;
+    text-align: center;
+}
+
+.card {
+    width: 100%;
+    max-width: 1000px;
+    margin-bottom: 1.8rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(13, 59, 102, 0.1);
+    border: 1px solid #e2e8f0;
+}
+
+.card-header {
+    font-weight: 600;
+    padding: 16px 20px;
+    background: #f8fafc;
+    color: #0d3b66;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Table */
+.table th {
+    background-color: #f1f5f9;
+    color: #0d3b66;
+    font-weight: 600;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Feedback Item */
+.feedback-item {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.feedback-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.feedback-content p {
+    margin: 8px 0;
+    color: #334155;
+    font-size: 0.95rem;
+}
+
+.feedback-actions textarea {
+    width: 100%;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 0.95rem;
+}
+
+.btn-feedback {
+    background: linear-gradient(to right, #0d3b66, #1a5f9e);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    transition: all 0.25s ease;
+}
+
+.btn-feedback:hover {
+    background: linear-gradient(to right, #0b2f52, #154a7a);
+    transform: translateY(-2px);
+}
+
+/* Trends Summary */
+.trends-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.trend-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+}
+
+.trend-card h5 {
+    color: #0d3b66;
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+.stat-number {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #0d3b66;
+}
+
+/* Loading */
+.prl-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .prl-dashboard {
+        padding: 1rem;
+    }
+
+    .card {
+        max-width: 100%;
+    }
+
+    .feedback-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}

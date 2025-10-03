@@ -1,0 +1,147 @@
+/* src/components/dashboards/PLDashboard.css */
+
+.pl-dashboard {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.dashboard-title {
+    color: #0d3b66;
+    font-weight: 700;
+    margin-bottom: 1.8rem;
+    font-size: 1.9rem;
+    text-align: center;
+}
+
+.card {
+    width: 100%;
+    max-width: 1000px;
+    margin-bottom: 1.8rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(13, 59, 102, 0.1);
+    border: 1px solid #e2e8f0;
+}
+
+.card-header {
+    font-weight: 600;
+    padding: 16px 20px;
+    background: #f8fafc;
+    color: #0d3b66;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Course Management */
+.course-management {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.add-course-form {
+    flex: 1;
+    min-width: 300px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.add-course-form h5 {
+    color: #0d3b66;
+    margin-bottom: 16px;
+}
+
+.assigned-courses {
+    flex: 1;
+    min-width: 300px;
+}
+
+.assigned-courses h5 {
+    color: #0d3b66;
+    margin-bottom: 16px;
+}
+
+/* Buttons */
+.btn-add-course {
+    background: linear-gradient(to right, #0d3b66, #1a5f9e);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    transition: all 0.25s ease;
+}
+
+.btn-add-course:hover {
+    background: linear-gradient(to right, #0b2f52, #154a7a);
+    transform: translateY(-2px);
+}
+
+/* Table */
+.table th {
+    background-color: #f1f5f9;
+    color: #0d3b66;
+    font-weight: 600;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+/* Monitoring Summary */
+.monitoring-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.summary-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 16px;
+    text-align: center;
+}
+
+.summary-card h5 {
+    color: #0d3b66;
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+.stat-number {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #0d3b66;
+}
+
+/* Loading */
+.pl-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .pl-dashboard {
+        padding: 1rem;
+    }
+
+    .card {
+        max-width: 100%;
+    }
+
+    .course-management {
+        flex-direction: column;
+    }
+
+    .add-course-form, .assigned-courses {
+        width: 100%;
+    }
+}
